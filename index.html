@@ -322,8 +322,23 @@
             z-index: 1;
             padding: 24px;
             font-size: 13px;
-            color: var(--text-lo);
+            color: #cbd5e1;
             text-align: center;
+        }
+
+        footer p {
+            margin: 8px 0 0;
+        }
+
+        footer a {
+            color: #c4b5fd;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        footer a:hover,
+        footer a:focus-visible {
+            color: #ffffff;
         }
 
         /* ── animations ── */
@@ -443,6 +458,12 @@
 
     <footer>
         <span id="footerText">&copy; 2024 KeyConvert · All rights reserved</span>
+        <p id="signingCredit">Code signing supported by <a href="https://signpath.org/" target="_blank"
+                rel="noopener noreferrer">SignPath Foundation</a>.</p>
+        <p id="projectLinks"><a href="https://github.com/steinberguriel-ctrl/keyboard" target="_blank"
+                rel="noopener noreferrer">Project on GitHub</a> · <a
+                href="https://github.com/steinberguriel-ctrl/keyboard/blob/main/PRIVACY.md" target="_blank"
+                rel="noopener noreferrer">Privacy Policy</a></p>
     </footer>
 
     <script>
@@ -511,6 +532,8 @@
                 ctaNote: "Windows / macOS / Linux · v1.0.8 · Free",
                 statLabel1: "Latest release", statLabel2: "Input lag", statLabel3: "Free forever",
                 footerText: "&copy; 2024 KeyConvert · All rights reserved",
+                signingCredit: 'Code signing supported by <a href="https://signpath.org/" target="_blank" rel="noopener noreferrer">SignPath Foundation</a>.',
+                projectLinks: '<a href="https://github.com/steinberguriel-ctrl/keyboard" target="_blank" rel="noopener noreferrer">Project on GitHub</a> · <a href="https://github.com/steinberguriel-ctrl/keyboard/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">Privacy Policy</a>',
                 dir: "ltr"
             },
             he: {
@@ -525,6 +548,8 @@
                 ctaNote: "Windows / macOS / Linux · גרסה 1.0.8 · חינמי",
                 statLabel1: "גרסה אחרונה", statLabel2: "השהיית קלט", statLabel3: "חינמי לתמיד",
                 footerText: "&copy; 2024 ממיר מקלדת · כל הזכויות שמורות",
+                signingCredit: 'חתימת הקוד בתמיכת <a href="https://signpath.org/" target="_blank" rel="noopener noreferrer">SignPath Foundation</a>.',
+                projectLinks: '<a href="https://github.com/steinberguriel-ctrl/keyboard" target="_blank" rel="noopener noreferrer">הפרויקט ב־GitHub</a> · <a href="https://github.com/steinberguriel-ctrl/keyboard/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">מדיניות פרטיות</a>',
                 dir: "rtl"
             }
         };
@@ -547,6 +572,8 @@
             document.getElementById("statLabel2").innerText = s.statLabel2;
             document.getElementById("statLabel3").innerText = s.statLabel3;
             document.getElementById("footerText").innerHTML = s.footerText;
+            document.getElementById("signingCredit").innerHTML = s.signingCredit;
+            document.getElementById("projectLinks").innerHTML = s.projectLinks;
             document.body.style.direction = s.dir;
         }
 
